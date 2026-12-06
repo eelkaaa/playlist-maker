@@ -34,57 +34,32 @@
     </LinearLayout>
 
     <com.google.android.material.switchmaterial.SwitchMaterial
+        style="@style/SettingsItem"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
         android:layout_marginTop="@dimen/margin_after_header"
-        android:background="?attr/selectableItemBackground"
-        android:fontFamily="@font/ys_display_regular"
-        android:paddingHorizontal="@dimen/margin_side"
-        android:text="@string/dark_theme"
-        android:textColor="@color/black"
-        android:textSize="@dimen/text_size_body" />
+        android:text="@string/dark_theme" />
 
     <TextView
+        style="@style/SettingsItem.Clickable"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
-        android:background="?attr/selectableItemBackground"
-        android:clickable="true"
-        android:fontFamily="@font/ys_display_regular"
-        android:gravity="center_vertical"
-        android:paddingHorizontal="@dimen/margin_side"
         android:text="@string/share_app"
-        android:textColor="@color/black"
-        android:textSize="@dimen/text_size_body"
-        app:drawableEndCompat="@drawable/share"
-        app:drawableTint="@color/pm_gray" />
+        app:drawableEndCompat="@drawable/share" />
 
     <TextView
+        style="@style/SettingsItem.Clickable"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
-        android:background="?attr/selectableItemBackground"
-        android:clickable="true"
-        android:fontFamily="@font/ys_display_regular"
-        android:gravity="center_vertical"
-        android:paddingHorizontal="@dimen/margin_side"
         android:text="@string/support"
-        android:textColor="@color/black"
-        android:textSize="@dimen/text_size_body"
-        app:drawableEndCompat="@drawable/support"
-        app:drawableTint="@color/pm_gray" />
+        app:drawableEndCompat="@drawable/support" />
 
     <TextView
+        style="@style/SettingsItem.Clickable"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
-        android:background="?attr/selectableItemBackground"
-        android:clickable="true"
-        android:fontFamily="@font/ys_display_regular"
-        android:gravity="center_vertical"
-        android:paddingHorizontal="@dimen/margin_side"
         android:text="@string/user_agreement"
-        android:textColor="@color/black"
-        android:textSize="@dimen/text_size_body"
-        app:drawableEndCompat="@drawable/arrow_forward"
-        app:drawableTint="@color/pm_gray" />
+        app:drawableEndCompat="@drawable/arrow_forward" />
 </LinearLayout>
 
 
