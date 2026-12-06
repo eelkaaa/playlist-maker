@@ -2,10 +2,9 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
-
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/pm_blue"
+    android:background="?attr/mainScreenBackground"
     android:orientation="vertical"
     android:paddingHorizontal="@dimen/margin_side"
     android:paddingBottom="@dimen/margin_bottom">

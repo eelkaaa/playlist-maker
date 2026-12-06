@@ -3,5 +3,9 @@
     <style name="Base.Theme.PlaylistMaker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <!-- Customize your dark theme here. -->
         <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="android:colorBackground">@color/pm_black</item>
+        <item name="colorOnBackground">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="mainScreenBackground">@color/pm_black</item>
     </style>
 </resources>

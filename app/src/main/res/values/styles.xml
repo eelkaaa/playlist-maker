@@ -14,20 +14,20 @@
         <item name="iconGravity">textStart</item>
         <item name="iconPadding">@dimen/button_icon_padding</item>
         <item name="iconTint">@color/pm_black</item>
-        <item name="rippleColor">?attr/colorControlHighlight</item>
+        <item name="rippleColor">@color/ripple_on_light</item>
     </style>
     
     <style name="SettingsItem">
         <item name="android:background">?attr/selectableItemBackground</item>
         <item name="android:fontFamily">@font/ys_display_regular</item>
         <item name="android:paddingHorizontal">@dimen/margin_side</item>
-        <item name="android:textColor">@color/black</item>
+        <item name="android:textColor">?attr/colorOnBackground</item>
         <item name="android:textSize">@dimen/text_size_body</item>
     </style>
 
     <style name="SettingsItem.Clickable">
         <item name="android:clickable">true</item>
         <item name="android:gravity">center_vertical</item>
-        <item name="drawableTint">@color/pm_gray</item>
+        <item name="drawableTint">?attr/colorOnSurfaceVariant</item>
     </style>
 </resources>
