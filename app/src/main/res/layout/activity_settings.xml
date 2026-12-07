@@ -43,6 +43,7 @@
         app:trackTint="@color/switch_track" />
 
     <TextView
+        android:id="@+id/button_share"
         style="@style/SettingsItem.Clickable"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
