@@ -57,6 +57,7 @@
         app:drawableEndCompat="@drawable/support" />
 
     <TextView
+        android:id="@+id/button_user_agreement"
         style="@style/SettingsItem.Clickable"
         android:layout_width="match_parent"
         android:layout_height="@dimen/settings_item_height"
