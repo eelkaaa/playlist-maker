@@ -33,6 +33,7 @@ class SettingsActivity : AppCompatActivity() {
         val buttonBack = findViewById<ImageButton>(R.id.button_back)
         val buttonUserAgreement = findViewById<TextView>(R.id.button_user_agreement)
         val buttonShare = findViewById<TextView>(R.id.button_share)
+        val buttonSupport = findViewById<TextView>(R.id.button_support)
 
         buttonBack.setOnClickListener {
             finish()
@@ -45,6 +46,18 @@ class SettingsActivity : AppCompatActivity() {
             intent.type = "text/plain"
             intent.putExtra(Intent.EXTRA_TEXT, url)
             startActivity(Intent.createChooser(intent, shareTitle))
+        }
+
+        buttonSupport.setOnClickListener {
+            val email = getString(R.string.email_support)
+            val subject = getString(R.string.subject_support)
+            val body = getString(R.string.body_support)
+            val intent = Intent(Intent.ACTION_SENDTO)
+            intent.data = "mailto:".toUri()
+            intent.putExtra(Intent.EXTRA_EMAIL, arrayOf(email))
+            intent.putExtra(Intent.EXTRA_SUBJECT, subject)
+            intent.putExtra(Intent.EXTRA_TEXT, body)
+            startActivity(intent)
         }
 
         buttonUserAgreement.setOnClickListener {
