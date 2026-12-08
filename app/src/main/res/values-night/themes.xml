@@ -7,5 +7,8 @@
         <item name="colorOnBackground">@color/white</item>
         <item name="colorOnSurfaceVariant">@color/white</item>
         <item name="mainScreenBackground">@color/pm_black</item>
+        <item name="searchFieldBackground">@color/white</item>
+        <item name="searchFieldIconAndHintColor">@color/pm_black</item>
+        <item name="colorControlActivated">@color/pm_blue</item>
     </style>
 </resources>

@@ -1,16 +1,15 @@
 package com.elka.playlistmaker
 
 import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.ImageButton
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.net.toUri
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.core.net.toUri
 
 class SettingsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -31,9 +30,9 @@ class SettingsActivity : AppCompatActivity() {
         }
 
         val buttonBack = findViewById<ImageButton>(R.id.button_back)
-        val buttonUserAgreement = findViewById<TextView>(R.id.button_user_agreement)
         val buttonShare = findViewById<TextView>(R.id.button_share)
         val buttonSupport = findViewById<TextView>(R.id.button_support)
+        val buttonUserAgreement = findViewById<TextView>(R.id.button_user_agreement)
 
         buttonBack.setOnClickListener {
             finish()
