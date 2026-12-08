@@ -15,6 +15,10 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class SearchActivity : AppCompatActivity() {
+
+    private var searchText: String = SEARCH_TEXT_DEF
+    private lateinit var inputEditText: EditText
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -26,7 +30,7 @@ class SearchActivity : AppCompatActivity() {
         }
 
         val buttonBack = findViewById<ImageButton>(R.id.button_back)
-        val inputEditText = findViewById<EditText>(R.id.input_edit_text)
+        inputEditText = findViewById(R.id.input_edit_text)
         val buttonClear = findViewById<ImageView>(R.id.button_clear)
 
         buttonBack.setOnClickListener {
@@ -41,11 +45,13 @@ class SearchActivity : AppCompatActivity() {
         }
 
         val textWatcher = object : TextWatcher {
-            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) { }
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
                 buttonClear.visibility = clearButtonVisibility(s)
+                searchText = s?.toString().orEmpty()
             }
-            override fun afterTextChanged(s: Editable?) { }
+
+            override fun afterTextChanged(s: Editable?) {}
         }
         inputEditText.addTextChangedListener(textWatcher)
     }
@@ -56,6 +62,22 @@ class SearchActivity : AppCompatActivity() {
         } else {
             View.VISIBLE
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString(SEARCH_TEXT_KEY, searchText)
+    }
+
+    override fun onRestoreInstanceState(savedInstanceState: Bundle) {
+        super.onRestoreInstanceState(savedInstanceState)
+        searchText = savedInstanceState.getString(SEARCH_TEXT_KEY, SEARCH_TEXT_DEF)
+        inputEditText.setText(searchText)
+    }
+
+    companion object {
+        private const val SEARCH_TEXT_KEY = "INPUT_TEXT"
+        private const val SEARCH_TEXT_DEF = ""
     }
 }
 
