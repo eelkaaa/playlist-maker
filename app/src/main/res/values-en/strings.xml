@@ -9,4 +9,7 @@
     <string name="share_app">Share the app</string>
     <string name="support">Write to support</string>
     <string name="user_agreement">User agreement</string>
+    <string name="subject_support">Message to the Playlist Maker app developers</string>
+    <string name="body_support">Thanks to the developers for an awesome app!</string>
+    <string name="clear">Clear</string>
 </resources>
